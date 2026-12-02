@@ -13,7 +13,7 @@ never blocks on it.
 ## Install
 
 ```bash
-hermes plugins install <owner>/hermes-plugin-tgstars --ref <40-char-sha>
+hermes plugins install ziololly/hermes-plugin-tgstars --ref <40-char-sha>
 hermes plugins enable tgstars
 ```
 

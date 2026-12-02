@@ -7,9 +7,9 @@
 name: tgstars
 version: '0.1.0'
 description: Telegram Stars invoices for media — send invoice, confirm checkout, deliver on payment.
-author: <owner>
+author: ziololly
 license: MIT
-homepage: https://github.com/<owner>/hermes-fanagent-plugin
+homepage: https://github.com/ziololly/hermes-plugin-tgstars
 kind: standalone
 provides_tools:
   - tg_stars
