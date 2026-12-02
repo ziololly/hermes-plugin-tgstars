@@ -1,0 +1,18 @@
+# Hermes plugin: Telegram Stars payments for paywalled media.
+#
+# Hermes has NO payment support in its Telegram adapter, and Telegram requires
+# pre_checkout_query to be answered within 10s or the payment fails outright.
+# So this plugin supplies the whole path: send invoice -> answer pre-checkout
+# -> on successful_payment, log the purchase and deliver the paid media.
+name: tgstars
+version: '0.1.0'
+description: Telegram Stars invoices for media — send invoice, confirm checkout, deliver on payment.
+author: <owner>
+license: MIT
+homepage: https://github.com/<owner>/hermes-fanagent-plugin
+kind: standalone
+provides_tools:
+  - tg_stars
+manifest_version: 2
+api_version: 1
+tags: [telegram, payments, stars, monetization]
